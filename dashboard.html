@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+<script src=
+"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js">
+</script>
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">
+<h1>Aegis Finance</h1>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="analytics.html">Analytics</a>
+<a href="reports.html">Reports</a>
+
+<button id="themeToggle">
+🌙
+</button>
+
+</nav>
+
+</header>
+
+<section class="dashboard-grid">
+
+<div class="dashboard-card">
+
+<h2>Total Budget</h2>
+
+<h1 id="budgetAmount">
+₹0
+</h1>
+
+</div>
+
+<div class="dashboard-card">
+
+<h2>Total Expenses</h2>
+
+<h1 id="expenseAmount">
+₹0
+</h1>
+
+</div>
+
+<div class="dashboard-card">
+
+<h2>Remaining Balance</h2>
+
+<h1 id="remainingAmount">
+₹0
+</h1>
+
+</div>
+
+</section>
+
+<section class="expense-section">
+
+<div class="form-card">
+
+<h2>Set Monthly Budget</h2>
+
+<form id="budgetForm">
+
+<input type="number"
+id="budgetInput"
+placeholder="Enter Budget">
+
+<button class="btn"
+type="submit">
+
+Set Budget
+
+</button>
+
+</form>
+
+<br>
+
+<h2>Add Expense</h2>
+
+<form id="expenseForm">
+
+<input type="text"
+id="title"
+placeholder="Expense Title"
+required>
+
+<input type="number"
+id="amount"
+placeholder="Expense Amount"
+required>
+
+<select id="category">
+
+<option>Food</option>
+<option>Travel</option>
+<option>Shopping</option>
+<option>Bills</option>
+<option>Entertainment</option>
+
+</select>
+
+<button class="btn"
+type="submit">
+
+Add Expense
+
+</button>
+
+</form>
+
+</div>
+
+<div class="list-card">
+
+<h2>Expense List</h2>
+
+<div id="expenseList"></div>
+
+</div>
+
+</section>
+
+<script src="js/theme.js"></script>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

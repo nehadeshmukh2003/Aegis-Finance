@@ -1,0 +1,21 @@
+.report-section{
+
+padding:50px 8%;
+
+}
+
+.report-card{
+
+background:var(--card);
+
+padding:40px;
+
+border-radius:30px;
+
+border:1px solid var(--border);
+
+box-shadow:var(--shadow);
+
+text-align:center;
+
+}

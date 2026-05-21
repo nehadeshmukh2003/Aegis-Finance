@@ -1,0 +1,11 @@
+{
+  "name": "aegis-finance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aegis Finance static front-end scaffold",
+  "scripts": {
+    "start": "echo \"Open index.html in a browser.\""
+  },
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,25 @@
+.chart-container{
+
+padding:50px 8%;
+
+}
+
+.chart-card{
+
+background:var(--card);
+
+padding:40px;
+
+border-radius:30px;
+
+border:1px solid var(--border);
+
+box-shadow:var(--shadow);
+
+}
+
+.chart-card h2{
+
+margin-bottom:25px;
+
+}
